@@ -1,0 +1,28 @@
+{
+  "name": "techvanta-ecommerce",
+  "version": "1.0.0",
+  "description": "TECHVANTA - Full-Stack Electronics E-Commerce Platform",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node --watch backend/server.js",
+    "db:init": "node backend/scripts/init-db.js",
+    "db:seed": "node backend/scripts/seed.js",
+    "admin:init": "node backend/scripts/init-admin.js",
+    "setup": "node backend/scripts/init-db.js && node backend/scripts/seed.js && node backend/scripts/init-admin.js",
+    "test:e2e": "node backend/scripts/verify-e2e.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "better-sqlite3": "^12.4.1",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "express-session": "^1.18.1",
+    "helmet": "^8.0.0",
+    "multer": "^2.5.0"
+  }
+}
